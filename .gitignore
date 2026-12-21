@@ -1,0 +1,34 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub/
+build/
+coverage/
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+
+# Platform build outputs
+android/.gradle/
+android/local.properties
+ios/Pods/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+macos/Pods/
+linux/flutter/ephemeral/
+windows/flutter/ephemeral/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets and local config
+.env
+*.env
+*.keystore
+*.jks
+key.properties
+google-services.json
+GoogleService-Info.plist

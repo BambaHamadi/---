@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>رفيقي – تطبيق مصرفي تجريبي</title>
+  <meta name="description" content="رفيقي تطبيق Flutter تجريبي يحاكي تجربة مصرفية كاملة بالعربية.">
+  <style>
+    :root {
+      --green: #075B50;
+      --green-dark: #153B35;
+      --gold: #D9A441;
+      --bg: #F5F7F6;
+      --line: #E5EBE8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--green-dark);
+      line-height: 1.8;
+    }
+    header {
+      background: var(--green);
+      color: #fff;
+      padding: 72px 24px;
+      text-align: center;
+    }
+    header h1 { font-size: 2.6rem; margin-bottom: 12px; }
+    header p { font-size: 1.15rem; opacity: 0.92; max-width: 640px; margin: 0 auto; }
+    .badge {
+      display: inline-block;
+      margin-top: 22px;
+      background: var(--gold);
+      color: var(--green-dark);
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-weight: bold;
+      font-size: 0.9rem;
+    }
+    main { max-width: 960px; margin: 0 auto; padding: 56px 24px; }
+    section { margin-bottom: 56px; }
+    h2 { font-size: 1.7rem; margin-bottom: 18px; color: var(--green); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 22px;
+    }
+    .card h3 { font-size: 1.05rem; margin-bottom: 6px; color: var(--green); }
+    .card p { font-size: 0.95rem; color: #3d5a55; }
+    ol.steps { padding-right: 22px; }
+    ol.steps li { margin-bottom: 10px; }
+    pre {
+      background: var(--green-dark);
+      color: #E8F2EE;
+      padding: 16px 20px;
+      border-radius: 12px;
+      direction: ltr;
+      text-align: left;
+      overflow-x: auto;
+      font-size: 0.95rem;
+    }
+    .notice {
+      background: #FFF7E6;
+      border-right: 4px solid var(--gold);
+      padding: 18px 22px;
+      border-radius: 12px;
+    }
+    .cta {
+      display: inline-block;
+      background: var(--green);
+      color: #fff;
+      text-decoration: none;
+      padding: 14px 28px;
+      border-radius: 14px;
+      font-weight: bold;
+      margin-top: 8px;
+    }
+    footer {
+      text-align: center;
+      padding: 28px;
+      color: #5b7570;
+      font-size: 0.9rem;
+      border-top: 1px solid var(--line);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>رفيقي</h1>
+    <p>تطبيق مصرفي تجريبي مبني بـ Flutter، يعرض تدفقات تسجيل الدخول والتحويلات وكشوف الحساب وفتح الحساب.</p>
+    <span class="badge">نسخة تجريبية · بيانات وهمية</span>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>الميزات</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>تسجيل الدخول</h3>
+          <p>دخول بالرقم ثم التحقق برمز OTP.</p>
+        </div>
+        <div class="card">
+          <h3>الصفحة الرئيسية</h3>
+          <p>عرض الرصيد والوصول السريع إلى الخدمات.</p>
+        </div>
+        <div class="card">
+          <h3>التحويلات</h3>
+          <p>إرسال مبلغ إلى مستفيد مع التحقق من البيانات.</p>
+        </div>
+        <div class="card">
+          <h3>كشف الحساب</h3>
+          <p>استعراض العمليات السابقة للحساب.</p>
+        </div>
+        <div class="card">
+          <h3>فتح حساب</h3>
+          <p>نموذج متعدد الخطوات مع رفع الهوية والصورة الشخصية.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>التشغيل</h2>
+      <ol class="steps">
+        <li>ثبّت Flutter وأدوات التطوير.</li>
+        <li>نفّذ الأوامر التالية داخل مجلد المشروع:</li>
+      </ol>
+      <pre>flutter pub get
+flutter run</pre>
+      <p style="margin-top: 14px;">بيانات التجربة: رمز التحقق <strong>123456</strong>، والرصيد الظاهر <strong>12,450.00 MRU</strong>.</p>
+    </section>
+
+    <section>
+      <h2>تنبيه مهم</h2>
+      <div class="notice">
+        <p>هذا المشروع <strong>ليس تطبيقاً مصرفياً جاهزاً للاستخدام المالي</strong>. الربط الحقيقي بالبنوك يتطلب واجهات رسمية، وخادماً آمناً، ومراجعة أمنية وقانونية، وموافقة البنك. لا تستخدم بيانات هوية حقيقية.</p>
+      </div>
+    </section>
+
+    <section style="text-align: center;">
+      <a class="cta" href="https://github.com/">عرض الكود على GitHub</a>
+    </section>
+
+  </main>
+
+  <footer>
+    رفيقي · مشروع تجريبي · Flutter
+  </footer>
+
+</body>
+</html>
